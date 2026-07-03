@@ -14,10 +14,6 @@ app = FastAPI()
 def home():
     return {"message": "this is home page"}
 
-# sql part 
-
-# databaseurl = "mysql+pymysql://root@127.0.0.1:3306/college"
-# databaseurl = "mysql+pymysql://root:sayali07@127.0.0.1:3306/college"
 
 engine = create_engine(DataBaseURL, echo=True)
 localsession = sessionmaker(autocommit=False,autoflush=False,bind=engine)
